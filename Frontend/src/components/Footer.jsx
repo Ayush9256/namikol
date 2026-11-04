@@ -243,7 +243,7 @@ function Footer() {
             {/* INSTAGRAM */}
 
             <a
-              href="https://www.instagram.com/namikol.official/"
+              href="https://www.instagram.com/namikolshoes.official?mdxt=ajRqcHYydnBsZTE5"
               aria-label="Instagram"
               className="flex h-14 w-14 items-center justify-center rounded-full border border-white/10 text-white transition duration-300 hover:border-white hover:bg-white hover:text-black"
             >
@@ -253,7 +253,7 @@ function Footer() {
             {/* FACEBOOK */}
 
             <a
-              href="https://www.facebook.com/namikol.official/"
+              href="https://www.facebook.com/share/19E1BsvRHB/"
               aria-label="Facebook"
               className="flex h-14 w-14 items-center justify-center rounded-full border border-white/10 text-white transition duration-300 hover:border-white hover:bg-white hover:text-black"
             >
@@ -263,7 +263,7 @@ function Footer() {
             {/* EMAIL */}
 
             <a
-              href="mailto:support@namikol.com"
+              href="mailto:namikolshoes@gmail.com"
               aria-label="Email"
               className="flex h-14 w-14 items-center justify-center rounded-full border border-white/10 text-white transition duration-300 hover:border-white hover:bg-white hover:text-black"
             >
@@ -401,10 +401,10 @@ function Footer() {
             </p>
 
             <a
-              href="mailto:support@namikol.com"
+              href="mailto:namikolshoes@gmail.com"
               className="font-semibold transition duration-300 hover:text-neutral-400"
             >
-              support@namikol.com
+              namikolshoes@gmail.com
             </a>
 
             <p className="text-[#687286]">

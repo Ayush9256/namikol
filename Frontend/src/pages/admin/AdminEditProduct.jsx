@@ -204,7 +204,7 @@ const AdminEditProduct = () => {
         );
       }
 
-      alert("Product updated successfully! ✅");
+      alert("Product updated successfully! âœ…");
 
       navigate("/admin/products");
     } catch (error) {
@@ -357,7 +357,7 @@ const AdminEditProduct = () => {
                         className="rounded-xl border border-white/10 bg-[#0b0b0b] p-3"
                       >
                         <label className="mb-2 block text-xs uppercase tracking-[0.12em] text-white/40">
-                          Size {size}
+                          UK {size}
                         </label>
 
                         <input

@@ -215,7 +215,7 @@ function OrderConfirmation() {
                   {order.skuCount === 1
                     ? "SKU"
                     : "SKUs"}{" "}
-                  • {order.itemCount}{" "}
+                  â€¢ {order.itemCount}{" "}
                   {order.itemCount === 1
                     ? "Item"
                     : "Items"}
@@ -256,11 +256,11 @@ function OrderConfirmation() {
 
                     <div className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs text-neutral-500">
                       <span>
-                        Size {item.size}
+                        Size UK {item.size}
                       </span>
 
                       <span>
-                        Quantity × {item.quantity}
+                        Quantity Ã— {item.quantity}
                       </span>
                     </div>
 
@@ -278,7 +278,7 @@ function OrderConfirmation() {
                         {Number(item.price || 0).toLocaleString(
                           "en-IN"
                         )}{" "}
-                        × {item.quantity}
+                        Ã— {item.quantity}
                       </p>
                     )}
                   </div>

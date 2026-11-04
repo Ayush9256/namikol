@@ -1167,15 +1167,15 @@ function AdminOrders() {
                                       <p className="mt-1 text-xs text-neutral-500">
                                         {item.category ||
                                           "Product"}{" "}
-                                        • Size{" "}
-                                        {item.size ||
+                                        â€¢ Size{" "}
+                                        UK {item.size ||
                                           "N/A"}
                                       </p>
 
                                       <p className="mt-2 text-xs text-neutral-400">
                                         Qty:{" "}
                                         {item.quantity}
-                                        {" × ₹"}
+                                        {" Ã— ₹"}
                                         {Number(
                                           item.price || 0
                                         ).toLocaleString(
@@ -1451,3 +1451,4 @@ function AdminOrders() {
 }
 
 export default AdminOrders;
+

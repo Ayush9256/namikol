@@ -190,7 +190,7 @@ function OrderDetails() {
                 {(order.skuCount || order.items?.length || 0) === 1
                   ? "SKU"
                   : "SKUs"}{" "}
-                • {order.itemCount || 0}{" "}
+                â€¢ {order.itemCount || 0}{" "}
                 {order.itemCount === 1 ? "Item" : "Items"}
               </p>
             </div>
@@ -225,7 +225,7 @@ function OrderDetails() {
                     <span>
                       Size:{" "}
                       <span className="text-white">
-                        {item.size}
+                        UK {item.size}
                       </span>
                     </span>
 
@@ -240,7 +240,7 @@ function OrderDetails() {
                   {item.quantity > 1 && (
                     <p className="mt-2 text-[10px] text-neutral-600">
                       ₹
-                      {Number(item.price).toLocaleString("en-IN")} ×{" "}
+                      {Number(item.price).toLocaleString("en-IN")} Ã—{" "}
                       {item.quantity}
                     </p>
                   )}

@@ -1237,7 +1237,7 @@ function Checkout() {
                             ? "Product"
                             : "Products"
                         }`}{" "}
-                    •{" "}
+                    â€¢{" "}
                     {checkoutItemCount}{" "}
                     {checkoutItemCount === 1
                       ? "Item"
@@ -1291,15 +1291,15 @@ function Checkout() {
 
                           <div className="mt-2 flex flex-wrap items-center gap-2 text-xs text-neutral-500">
                             <span>
-                              Size {item.size}
+                              Size UK {item.size}
                             </span>
 
                             <span className="text-neutral-700">
-                              •
+                              â€¢
                             </span>
 
                             <span>
-                              Qty ×{" "}
+                              Qty Ã—{" "}
                               {item.quantity}
                             </span>
                           </div>
@@ -1330,7 +1330,7 @@ function Checkout() {
                               ).toLocaleString(
                                 "en-IN"
                               )}{" "}
-                              ×{" "}
+                              Ã—{" "}
                               {
                                 item.quantity
                               }
@@ -1430,7 +1430,7 @@ function Checkout() {
               </button>
 
               <p className="mt-4 text-center text-[10px] uppercase tracking-[0.12em] text-neutral-600">
-                Secure checkout • NAMIKOL
+                Secure checkout â€¢ NAMIKOL
               </p>
             </div>
           </div>

@@ -159,7 +159,7 @@ function Cart() {
                       <p className="mt-1 text-sm text-neutral-500">
                         Size:{" "}
                         <span className="text-white">
-                          {item.size}
+                          UK {item.size}
                         </span>
                       </p>
                     </div>

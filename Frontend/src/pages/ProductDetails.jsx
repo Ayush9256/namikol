@@ -356,9 +356,9 @@ function ProductDetails() {
                         ? "border-white bg-white text-black"
                         : "border-white/20 text-white hover:border-white"
                     } disabled:cursor-not-allowed disabled:opacity-30`}
-                    aria-label={`Size ${sizeItem.size}, ${sizeItem.stock} available`}
+                    aria-label={`UK Size ${sizeItem.size}, ${sizeItem.stock} available`}
                   >
-                    {sizeItem.size}
+                    UK {sizeItem.size}
                   </button>
                 ))}
               </div>
@@ -366,7 +366,7 @@ function ProductDetails() {
               <p className="mt-3 text-sm text-[#8b97aa]">
                 Selected:{" "}
                 <span className="font-semibold text-white">
-                  {selectedSize || "Please select a size"}
+                  {selectedSize ? `UK ${selectedSize}` : "Please select a size"}
                 </span>
               </p>
             </div>
@@ -418,7 +418,7 @@ function ProductDetails() {
 
                 {selectedSize && selectedSizeStock > 0 ? (
               <p className="mt-4 font-semibold text-green-500">
-                In Stock ({selectedSizeStock} available in size {selectedSize})
+                In Stock ({selectedSizeStock} available in size UK {selectedSize})
               </p>
             ) : (
               <p className="mt-4 font-semibold text-red-500">
@@ -507,7 +507,7 @@ function ProductDetails() {
             </h3>
 
             <p className="mt-2 text-[#687286]">
-              Delivery within 3–5 days.
+              Delivery within 3â€“5 days.
             </p>
           </div>
 
@@ -555,3 +555,5 @@ function ProductDetails() {
 }
 
 export default ProductDetails
+
+

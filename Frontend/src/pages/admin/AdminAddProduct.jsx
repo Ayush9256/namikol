@@ -113,7 +113,7 @@ const AdminAddProduct = () => {
 
       await api.post("/products", data);
 
-      alert("Product added successfully! 🛍️");
+      alert("Product added successfully! ðŸ›ï¸");
 
       navigate("/admin/products");
     } catch (error) {
@@ -238,7 +238,7 @@ const AdminAddProduct = () => {
                         className="rounded-xl border border-white/10 bg-[#0b0b0b] p-3"
                       >
                         <label className="mb-2 block text-xs font-medium uppercase tracking-[0.12em] text-white/50">
-                          Size {size}
+                          UK {size}
                         </label>
 
                         <input
