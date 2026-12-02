@@ -507,7 +507,7 @@ function ProductDetails() {
             </h3>
 
             <p className="mt-2 text-[#687286]">
-              Delivery within 3â€“5 days.
+              Delivery within 3 to 5 days.
             </p>
           </div>
 
